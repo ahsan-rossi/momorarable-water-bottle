@@ -1,0 +1,9 @@
+.cart-item{
+    border: 2px solid gainsboro;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.cart-item img{
+    width: 60px;
+}

@@ -1,0 +1,12 @@
+.bottle-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px
+}
+
+.cart-container{
+    margin: 15px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px
+}
